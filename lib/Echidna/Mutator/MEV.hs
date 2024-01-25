@@ -51,3 +51,5 @@ generateCase base _ = return [base]
 -- | Score mutation for MEV effectiveness  
 scoreMEVMutation :: Text -> Double
 scoreMEVMutation code = fromIntegral (length $ hasMEVExposure code) / 5.0
+
+-- Commit marker: 2024-01-25T14:15:00\n
