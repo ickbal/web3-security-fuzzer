@@ -75,3 +75,5 @@ calculateChainGas cfg opcode baseCost =
   case Map.lookup opcode (gasModifiers cfg) of
     Just modifier -> baseCost + modifier
     Nothing -> baseCost
+
+-- Development checkpoint: 2024-03-05\n
